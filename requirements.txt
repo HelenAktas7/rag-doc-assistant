@@ -1,0 +1,8 @@
+groq
+fastembed
+faiss-cpu
+rank-bm25
+pypdf
+numpy
+python-dotenv
+streamlit
