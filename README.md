@@ -6,7 +6,7 @@
 
 PDF, Markdown ve TXT dokümanlarını sayfa numarasını koruyarak akıllı parçalara ayıran, **Hibrit Arama (FAISS + BM25 + RRF)** ile en alakalı bağlamı bulan, **çift katmanlı halüsinasyon koruması** altında sayfa numaralı kaynak göstererek yanıt üreten ve kendi başarımını **LLM-as-a-Judge** yöntemiyle ölçen **%100 ücretsiz** uçtan uca RAG (*Retrieval-Augmented Generation*) platformu.
 
-> 🌐 **Canlı Uygulama:** [https://doc-rag-as.streamlit.app/](https://documind-rag-assistant.streamlit.app) 
+> 🌐 **Canlı Uygulama:** [https://doc-rag-as.streamlit.app/](https://doc-rag-as.streamlit.app/) 
 
 ---
 
