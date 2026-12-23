@@ -38,47 +38,125 @@ def inject_css() -> None:
     st.markdown(
         """
         <style>
+        /* Koyu gece laciverti ana arka plan */
         [data-testid="stAppViewContainer"] {
-            background: linear-gradient(180deg, #F8FAFC 0%, #EEF2FF 100%);
+            background: linear-gradient(180deg, #060A17 0%, #0B132B 55%, #121B3A 100%);
+            color: #E2E8F0;
         }
+
+        [data-testid="stHeader"] {
+            background: transparent;
+        }
+
+        /* Sol panel derin lacivert + mor kenarlık */
         [data-testid="stSidebar"] {
-            background: linear-gradient(180deg, #FFFFFF 0%, #F1F5F9 100%);
-            border-right: 1px solid #E2E8F0;
+            background: linear-gradient(180deg, #080E21 0%, #101936 100%);
+            border-right: 1px solid #2D225A;
         }
+
+        /* Parlak mor-lavanta başlık */
         .hero-title {
-            font-size: 2rem;
+            font-size: 2.05rem;
             font-weight: 800;
-            background: linear-gradient(90deg, #312E81, #4F46E5, #7C3AED);
+            background: linear-gradient(90deg, #DDD6FE 0%, #A78BFA 45%, #7C3AED 100%);
             -webkit-background-clip: text;
+            background-clip: text;
             -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 3px 12px rgba(124, 58, 237, 0.35));
             margin-bottom: 0.2rem;
         }
+
+        /* Ana butonlar: koyu mor */
+        button[kind="primary"] {
+            background: linear-gradient(135deg, #5B21B6 0%, #4C1D95 100%) !important;
+            border: 1px solid #7C3AED !important;
+            border-radius: 14px !important;
+            color: #F5F3FF !important;
+            font-weight: 700 !important;
+            box-shadow: 0 4px 14px rgba(91, 33, 182, 0.45) !important;
+            transition: all 0.2s ease !important;
+        }
+
+        button[kind="primary"]:hover {
+            background: linear-gradient(135deg, #6D28D9 0%, #5B21B6 100%) !important;
+            box-shadow: 0 6px 18px rgba(124, 58, 237, 0.55) !important;
+        }
+
+        /* İkincil butonlar & indir butonu: lacivert-mor */
+        button[kind="secondary"], [data-testid="stDownloadButton"] button {
+            background: #171D3D !important;
+            border: 1px solid #5B21B6 !important;
+            border-radius: 14px !important;
+            color: #DDD6FE !important;
+            font-weight: 600 !important;
+        }
+
+        button[kind="secondary"]:hover, [data-testid="stDownloadButton"] button:hover {
+            background: #222654 !important;
+            border-color: #8B5CF6 !important;
+            color: #FFFFFF !important;
+        }
+
+        /* Sohbet mesaj kartları */
+        [data-testid="stChatMessage"] {
+            background: rgba(17, 26, 54, 0.78);
+            border: 1px solid #262E59;
+            border-radius: 16px;
+            padding: 12px 16px;
+            margin-bottom: 10px;
+        }
+
+        /* Metrik kutucukları (Evaluation sekmesi) */
+        [data-testid="stMetric"] {
+            background: linear-gradient(135deg, #111A38 0%, #191B45 100%);
+            border: 1px solid #4C1D95;
+            border-radius: 16px;
+            padding: 12px 16px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.4);
+        }
+
+        /* Dark mode rozetler */
         .badge-ok {
             display: inline-block;
-            background: #DCFCE7;
-            color: #166534;
+            background: rgba(16, 185, 129, 0.16);
+            color: #6EE7B7;
+            border: 1px solid rgba(16, 185, 129, 0.4);
             padding: 3px 10px;
             border-radius: 999px;
             font-size: 0.78rem;
             font-weight: 700;
+            margin-bottom: 6px;
         }
+
         .badge-guard {
             display: inline-block;
-            background: #FEF3C7;
-            color: #92400E;
+            background: rgba(245, 158, 11, 0.16);
+            color: #FCD34D;
+            border: 1px solid rgba(245, 158, 11, 0.4);
             padding: 3px 10px;
             border-radius: 999px;
             font-size: 0.78rem;
             font-weight: 700;
+            margin-bottom: 6px;
         }
+
+        /* Koyu lacivert + mor şeritli kaynak kartları */
         .source-card {
-            background: #FFFFFF;
-            border: 1px solid #E2E8F0;
-            border-left: 4px solid #6366F1;
+            background: #0F1733;
+            color: #E2E8F0;
+            border: 1px solid #2C275B;
+            border-left: 4px solid #7C3AED;
             border-radius: 12px;
             padding: 12px 14px;
             margin-bottom: 10px;
             font-size: 0.88rem;
+        }
+
+        /* Chat giriş kutusu */
+        [data-testid="stChatInput"] > div {
+            background: #111A36 !important;
+            border: 1px solid #5B21B6 !important;
+            border-radius: 16px !important;
         }
         </style>
         """,
